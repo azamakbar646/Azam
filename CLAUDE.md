@@ -18,6 +18,7 @@ Other campaigns mentioned before: Honeyque, JAYJUN (no details saved).
 - Drafts may promise only "we'll confirm with the brand and let you know" for unknown usage rights, and the user must follow up. Flag that promise in the notes.
 - Each draft ends with a "Notes for you (Irfan)" block: name mismatch between outreach greeting, sender name and signature, possible non-U.S. location, other campaigns, deliverables not confirmed, links untested.
 - Creators in two campaigns (second confirmation): keep the threads separate and never mention the other campaign in the draft.
+- NEVER ask a creator to fill out, resubmit or "submit again" the Google shipping form (user instruction, Dec 12). The form is sent once. This also covers address corrections (for example a missing unit/apt number): do not tell them to redo the form. Flag the address issue to Irfan in the notes instead so he can handle it himself.
 
 ## ELROEL Pang Pang Sun Cushion PLUS x Costco (Fall campaign)
 - Product: ELROEL Pang Pang Sun Cushion Plus (gift). Sold on U.S. Costco.com, cushion + refill set.
