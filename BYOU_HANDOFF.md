@@ -1,6 +1,6 @@
 # BYOU Influencer Gifting: Complete Handoff File
 
-Last updated: Dec 7, 2026. Give this whole file to the new Claude at the start of the chat and say: "Read this file fully and follow every rule in it."
+Last updated: Dec 17, 2026 (covers everything up to Kassandra Purvis / Maryna Kryvytska, screenshots 6729 to 6825). Give this whole file to the new Claude at the start of the chat and say: "Read this file fully and follow every rule in it."
 
 ---
 
@@ -17,6 +17,10 @@ Last updated: Dec 7, 2026. Give this whole file to the new Claude at the start o
 - If the same screenshot comes again, say it is the same message and repeat the draft only if useful.
 - Irfan writes requests in Roman Urdu (e.g. "message bna do", "follow up message karna hai", "reply bnao"). Answer the request directly.
 - When Irfan asks for a Teams message to Seulgi/Sohyeon/Kevin, write it in first person **"I"** (not "we"). Irfan corrected this on Dec 7.
+- **Also read CLAUDE.md in the repo (/home/user/Azam/CLAUDE.md).** It holds the same rules in short form. If anything conflicts, the newest instruction from Irfan wins; the "Dec 12 no-resubmit-form" rule below is the newest.
+- **Late replies:** add a short "sorry for the delay!" in the draft only when our reply is roughly 11+ hours late (replies under about 9 hours old get none). Tell Irfan in the notes that he can remove it.
+- **Real subject hidden:** if the thread subject is not visible, use the campaign's standard subject (ELROEL: corrected, without the typos "[Gifted Collab]]" and "Campagin") and tell Irfan to use Reply in the thread.
+- **Conditional drafts:** if Irfan types something like "isko form send kr do" under a screenshot, do exactly that (e.g. send the form) but flag any rule it bends (for example Gold Cream U.S. audience below 50%: 41.5% on Dec 17) in the notes.
 - Keep tone professional. Irfan rejected the line "Please reply with a simple 'Yes' or 'No'" as unprofessional. Use "Please let us know when you get a chance."
 
 ---
@@ -49,7 +53,8 @@ Last updated: Dec 7, 2026. Give this whole file to the new Claude at the start o
 - U.S. shipping only. Add "Please note that we can only ship to U.S. addresses." in most drafts (not needed in ELROEL short template unless strong non-U.S. signal, not needed in pure declines).
 - If a creator emails their address/phone/email: do **not** repeat it, do not copy it into the sheet from the email, and redirect to the official form with:
   "For accuracy and privacy, we're not able to use shipping details sent by email, so we kindly ask you to submit them through our official shipping form below."
-- Exception handled case by case: sheet row says "need unit or apt #" (address came from the form). Ask by email for the unit number (see template). Flag the gray area.
+- **NEVER ask a creator to fill out, resubmit or "submit again" the Google shipping form (Irfan, Dec 12).** The form is sent once. This also covers address corrections such as a missing unit/apt number: do NOT tell them to redo the form (the old "Missing unit / apt number" template in section 3 is retired). Flag the address issue to Irfan in the notes so he handles it himself.
+- Do not copy anything from a creator's email address/phone/shipping details into the sheet; do not repeat it in the draft.
 
 ### Promises
 - The only allowed promise for unknowns is "we'll confirm with the brand and let you know". Use it mainly for usage rights / in-store filming / Costco link. Every time you use it, add a **"PROMISE flag (zaroori)"** bullet in notes so Irfan follows up.
@@ -397,7 +402,7 @@ Best,
 BYOU Team
 ```
 
-**Missing unit / apt number (sheet note "need unit or apt #")**
+**Missing unit / apt number (sheet note "need unit or apt #")** RETIRED on Dec 12: do not use this template and never ask creators to redo the form. Tell Irfan in the notes and let him handle it. Old text kept for history only:
 ```
 Hi [Name],
 
@@ -475,6 +480,51 @@ Erika Lopez (cepoLAB, ESSENPICK, re:nk, Gold Cream passed 78.7%), collab.stcm@gm
 
 ### Declined / closed (mark in sheet, don't re-contact)
 Shella (Gold Cream, U.S. 47.1%), Benice (Costa Rica), Emiliya Rodopska (UK), Gizem (Turkish, declined), Kia (Costco too far), Rheagan Schaefer, Erin Ward, Melissa Epps, Jessica Lynn Sivertsen, Sienna, Shanna Nicole, Ivane Laguerre, Olena Baranovska, Mariia, Anastasiia Gabysheva, Jemmi, Linda Butler, Caithy B, Irina Sergeeva, Kelsi Campbell, Cat Gretschel, Brittney Izzy, Karen Gonzalez, Yonaina Balzan, Galyna Gura, Jessica Rahman, Anahi/Genesis Sabando, Katherine Gonzalez/Yasuara, Omo Odia, Lia Kim, Sarah Lykins, Feneya Marrero (all paid-only / PR-only; gifted-only replies sent or drafted). Lissette (agency says no longer on roster). Zara Komek (Brand Battles sales pitch, not a creator).
+
+---
+
+## 4b. Cases drafted Dec 8 to Dec 17 (screenshots 6729 to 6825) and what is still open
+
+Everything below is a DRAFT only (nothing was sent by Claude). Irfan decides what to send.
+
+### Promises made in drafts (Irfan must follow up with brand or sheet)
+- **Usage and ad rights ("we'll confirm with the brand"):** goodal: Anam Seyal, Jaleesa Howard, Mell (Dec 17, "any usage details"); Gold Cream: Maria, Grace Valerie, Jennifer Renata; ELROEL: Michelle ("check with the brand", she disliked the product and had trouble filming); ELROEL Denise Romero (Dec 17): "we'll confirm the posting timeline with the brand" (ELROEL deadline is NOT known).
+- **Costco link and shelf footage:** Kashvi Khurana (goodal).
+- **Delivery status and tracking:** Natasha Saxena (ELROEL, says not received although our Dec 15 check-in said delivered; greeting "Mani"; check address and tracking, Indian-style name so confirm U.S. address).
+- Older: Cynthia Lou team ingredient list (ELROEL) and Shamirra Johnson (ESSENPICK).
+
+### Gold Cream
+- Form sent (audience passed): Brenda Mishelle (U.S. 85.4%, also in re:nk), Ilhama Safarova (U.S. 95.4%, won't show face close-ups, will film in-store at Costco and show the cream on the back of the hand; before and after dropped, Irfan decides), Kaylin Nikole / The Social Edit (U.S. 91.6%, Dec 17; email body was hidden, check the thread; Step 1 asked for a before and after, answer unclear), Brittany Ross Ellerbe (conditional: form if U.S. 50%+ else decline).
+- Form sent at Irfan's request even though U.S. is 41.5% (unnamed creator, image 6748, "Hi there"): Irfan to verify name and the 50% rule.
+- Step 1 sent: Celi (araceliizarraraz; also ESSENPICK), Viktoria Borynska (Dec 9 reply never answered, strong non-U.S.), Katherine Baker, Pritisha / Ishneha Urjoon (strong non-U.S.), Анна коваль (greeting "Annaray", Ukrainian), Rathana Perez, "Rara714 northington" (greeting "Alexis"), Shweta Mark (Dec 17, "I'm interested!", Indian-style name, U.S.-only line included).
+- Conditional (gifted not yet confirmed): Tatum Nies (closed thread, optional thanks), Kaila, Jennifer Renata, Keti Surmanidze (greeting "Katie", Georgian surname), Jessy De leon (username Jessica), Dominique Wiggins (BeautyAndMoore).
+- Paid or media-kit asks, gifted-only decline, no form: Sabrina Perlleshi, Maria, Grace Valerie, Eena Macaspac (Grail agency for "Eva", +32 phone not repeated, no pronouns), Sandra (greeting "Misoi"), Kristen / Style Wax Poetic (Dec 17, asked budget and usage rights), Wynne Jean (Dec 17, attached media kit, not opened).
+- Closed, no reply: Sophie (ELROEL, declined), Amber M / Amber Middlebrooks (auto-reply, back Dec 22). Farah Khaliqi: which Nature Republic product unknown, asked Irfan.
+
+### re:nk
+- Forms sent: Kaelah Sabree, Jen Hays, Lyrik Walker (also cepoLAB), Alice, Brenda Mishelle, fatna Haroun, Stephany Canuto, Kassandra Purvis (Dec 17, reply was only "Yes"), Maryna Kryvytska (Dec 17, Ukrainian surname, U.S.-only line; different person from Maryna Stupak).
+- Maryna Stupak: Ukrainian header, form held, U.S.-only line. Declines: William Lee / Starline agency (for Alice), Snuggles with Vy (also ESSENPICK), Rebecca Rose, Marisa Cook. Desiree Singh passed (two weeks too short).
+
+### goodal
+- Forms sent: Alexandra Bendit (greeting "Tiny"), Dannavaaa (Spanish, strong non-U.S.), Mitali Bhatt, Arshpreet Kaur (already in sheet), Faria Affren, Baraa Al Tameemi, Aaya Almahdi (greeting "Ayya"), Vanessa Gomes / Dutra (address, phone in email not repeated), Brittley Humphrey, Samantha Goedhart (greeting "Sami"), Priscila Azevedo Biggers, Ja'Kala La'Sha, Evelyn Covarrubias (reply 5+ weeks late), Jacinda Casillas, DENISSE, Chelsea.
+- Paid or unclear, no form: TheAunnaJ, Zarina, Elena Tretyakova, Jaleesa Howard, Michelle Morillo, Anam Seyal, Sofia Randazzo (campaign inferred as goodal, confirm), Paula, Mell (Dec 17, UGC creator with a starting rate, rate not repeated; draft answers platform, deadline, shipping).
+- Cherine declined for health (rosacea).
+
+### ESSENPICK
+- Forms sent: Celi, Pooja Raj (greeting "Poojas"), Pritisha / Ishneha Urjoon, Ambrielle August (out of the country Dec 19 to 27), Ling Ibarra / Ling Lach (TikTok Shop link unknown). Lizzie Lopez (paid ask). Declined: Amanda Sinnott (no posting), Sierra Bowden (paid only).
+
+### ELROEL
+- Forms sent: Meredith Pendleton, Mary Coder, Leah Scott (greeting "Atlanta"), Andrea Kasey, Britney Rocha, Katya Olishevska (Ukrainian header, our greeting "Катерина", "Hi there", U.S.-only line), Lorena Canoa (asked address by email or form, told to use the form), Denise Romero (asked timeline and hashtags; hashtags and both tags answered, timeline = PROMISE). Declined: Ashley / UGC Mamiislas (paid). Natasha Saxena and Michelle: see promises.
+
+### cepoLAB
+- Lyrik Walker (form sent Dec 8, now "I'm interested", recap only). Alexia Joyner (hair extension vendor pitch, optional thanks).
+
+### Sheet checks
+- Inna Zolotukhina row: state written in Cyrillic "Нью-Йорк" with no price or tracking; Irfan types "NY" himself and confirms U.S.
+- Duplicates / double shipping: Celi, Brenda Mishelle, Pritisha, Snuggles with Vy, Lyrik Walker, Alice, Desiree Singh.
+- Late-reply checks: Evelyn Covarrubias (Nov 9), Celi (Dec 3), Viktoria (Dec 9).
+- Campaign confirmations needed: Sofia Randazzo, Farah Khaliqi, Amber M, Desiree Singh, earlier Deja Westbrook, Shannon Petrie, Taryn De La Rosa / NYRAT, Krystal.
+- Test the Gold Cream TikTok reference link (failed earlier). Price $49.99 vs $48.99 still unconfirmed. goodal prices: verify before sending.
 
 ---
 
