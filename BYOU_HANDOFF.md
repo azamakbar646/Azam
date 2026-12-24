@@ -361,6 +361,14 @@ BYOU Team
 ```
 Always tell Irfan to open the original attachment (thumbnails can be cropped; Shella's case).
 
+### 2.6b UNOVE Deep Damage Repair Shampoo + Conditioner Set x Costco US (new, materials received Dec 24)
+Full details are in CLAUDE.md ("UNOVE" section). Short version:
+- Gifted full-size 500ml shampoo + 500ml conditioner set, Costco US IN-STORE only, $39.99. Deliverable per outreach: 1 piece of content. Deadline, Story requirement, in-store filming, membership, usage rights: unknown (ask Irfan, promise only "we'll confirm with the brand").
+- Subject: "Korea's #1 Haircare Brand (Olive Young 2022-2025) by UNOVE, Now at Costco!" Deck/guideline links are in the first email (do not resend).
+- Form (Irfan, Dec 24): https://docs.google.com/forms/d/e/1FAIpQLSdz0eQmJeWcR251bkf0hPbXLH_FAUEtjUjtjuu-NCXcPMcxJw/viewform?usp=header . Confidential? U.S. question in the form? Unknown, ask.
+- Tags @unove.global (IG/TikTok) + @costco. Hashtags #UNOVE #UNOVECostco #Costco #CostcoFinds #CostcoBeauty #KHaircare #GlassHair #DamageRepair.
+- "No.1 haircare brand" is BRAND level (Olive Young 2022-2025) only. Do not reuse the before/after photos (they include a leave-in not in the set). 92% scalp-oil and 2-week claims only in brand wording ("helps").
+
 ### 2.7 Paused / stopped / older campaigns
 - **AMOS Professional Green Tea Active Shampoo:** PAUSED (inventory issue, Seulgi Oct 23). New confirmations get a short apology ("we unfortunately can't send the product at this time due to an inventory issue, sorry for the change, we'll reach out again if the campaign reopens"). Already-seeded creators get normal replies. Form: https://docs.google.com/forms/d/1y6e3Qmu510lTf1VdtHvWwqZClqN8q0x4z9W1cwrHv4I/edit . Tag @amosprofessional_global.
 - **Dr.FORHAIR Folligen Original Shampoo:** STOPPED (Seulgi Oct 23 + Nov 4). New confirmations get the same apology. Already-seeded creators (e.g. Lorena Lattanzio, plans to post by Dec 4) get normal replies. Tag @drforhair.global.
