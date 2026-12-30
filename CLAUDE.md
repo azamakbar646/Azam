@@ -79,7 +79,8 @@ Other campaigns mentioned before: Honeyque, JAYJUN (no details saved).
   - Technology: Elixir Barrier Mechanism (moisturize, nourish, protect).
 
 ## Espoir Water Splash Sun Serum
-- Form: https://docs.google.com/forms/d/e/1FAIpQLSduT2-HG9Tu5CHPvVExjMtPWghL8M0bpDRnVKVH1TH-Rh_N1g/viewform?usp=header
+- PAUSED (Irfan, Dec 29/30, 2026: "yai campaign pause hi"). Do NOT send the Espoir form or accept new Espoir confirmations. Reply to Espoir creators with a short apology: we unfortunately can't send the product at this time, sorry for the change, we'll reach out again if the campaign reopens. Promise nothing else (same wording as AMOS/Dr.FORHAIR, but do not give "inventory issue" as the reason, the reason is not known). Already-seeded creators (e.g. Anyelina, Tina Demoya) still get normal replies. Reason for the pause and restart date: not known, ask Irfan if needed.
+- Form (history only while paused): https://docs.google.com/forms/d/e/1FAIpQLSduT2-HG9Tu5CHPvVExjMtPWghL8M0bpDRnVKVH1TH-Rh_N1g/viewform?usp=header
 - 1 short-form video or detailed Threads review within 2 weeks; mention available at Costco.
 - Tags: @espoir_official_us @espoir_makeup @costco. Hashtags: #espoir #sunscreen #costcomusthaves #costcohaul #costco #skincare #kbeauty
 - Tip: rub serum between hands first so capsules melt in. No B-roll exists. Don't mention old "$10 OFF" pricing.
